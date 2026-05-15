@@ -1,6 +1,6 @@
 # AWS IAM Privilege Escalation Policy Scanner
 
-This tool is a static analyzer designed to identify privilege escalation vectors within AWS IAM policies (JSON). It is accessible at: https://iam-policy-scanner.matthieusonzogni.com
+This tool is a static analyzer designed to identify privilege escalation vectors within AWS IAM policies (JSON). It is accessible at: https://matthieusonzogni.com/AWS-IAM-privilege-escalation-policy-scanner/
 
 ## Overview
 
